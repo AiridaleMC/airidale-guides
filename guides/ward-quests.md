@@ -27,7 +27,9 @@ Each ward has its own quest tier:
 | B Ward | Tier IV |
 | A Ward | Tier V |
 
-Ordinary quests become available again 23 hours after you complete them. Weekly quests become available again seven days after completion and reward one virtual Epic Crate Key.
+Ordinary quests become available again 23 hours after you complete them.
+
+The seven-day cooldown for a weekly quest starts when you accept it. Completing the quest earns you one virtual Epic Crate Key. If you accept it on Monday and finish it on Friday, you can take it again the following Monday, seven days after you first accepted it.
 
 Moving into a new ward resets quest progress from the ward you leave. Prestiging resets progress for every quest, so finish anything important before ranking into a new ward or prestiging.
 
